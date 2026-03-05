@@ -35,7 +35,7 @@ A simple modern, responsive movie discovery application built with **React** and
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/hishamthajudheen/movie-app.git](https://github.com/hishamthajudheen/movie-app.git)
+    git clone [https://github.com/hishamthajudheen/movie-app.git]
     cd movie-app
     ```
 
